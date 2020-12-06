@@ -146,7 +146,6 @@ The following is a list of every PVM archive in the European Dreamcast version o
 * [[CON_REGULAR_E]]
 * [[C_SELECT1]]
 * [[C_SELECT2]]
-* [[dirs.txt]]
 * [[E101]]
 * [[E101R_BG]]
 * [[E101R_TIKEI]]

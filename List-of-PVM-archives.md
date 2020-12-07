@@ -1,4 +1,4 @@
-The following is a list of every PVM archive in the European Dreamcast version of _Sonic Adventure_.
+The following is a list of every PVM archive in the (European) Dreamcast version of _Sonic Adventure_.
 
 * [[A_HEAD]]
 * [[A_MASTER]]

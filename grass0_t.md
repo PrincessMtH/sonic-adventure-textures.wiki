@@ -14,4 +14,4 @@ See:
 * [[mrb_256k_simueb]] (a variation of [[mrb_256s_simueb]])
 ## Sources
 ### Grassy_t
-[![Grassy_t](http://textures.forrest.cz/textures/library/organic/Grassy_t.jpg)](http://textures.forrest.cz/index.php?spgmGal=organic&spgmPic=28)<br>This texture, found in the [[Forrest Gump Texture Library]], was tinted and made more saturated, but is otherwise largely unedited. The Forrest Gump Texture Library is likely not the original source of this image, so this page will be updated in the future if the original is identified.
+[![Grassy_t](http://textures.forrest.cz/textures/library/organic/Grassy_t.jpg)](http://textures.forrest.cz/index.php?spgmGal=organic&spgmPic=28)<br>This texture, found in the **[[Forrest Gump Texture Library]]**, was tinted and made more saturated, but is otherwise largely unedited. The Forrest Gump Texture Library is likely not the original source of this image, so this page will be updated in the future if the original is identified.

@@ -2,4 +2,4 @@
 ## Textures
 
 | [![st3_nbg](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/st3_nbg.png)](st3_nbg "st3_nbg") | [![st3_nbg2](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/st3_nbg2.png)](st3_nbg2 "st3_nbg2") |
- 
+| --- | --- |

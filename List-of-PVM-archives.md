@@ -289,7 +289,7 @@ The following is a list of every PVM archive in the European Dreamcast version o
 * [[FINALEGG1]]
 * [[FINALEGG2]]
 * [[FINALEGG3]]
-* [[FINALEGG4]]
+* [[pvm/FINALEGG4]]
 * [[FISHING]]
 * [[FPACK]]
 * [[FROG]]

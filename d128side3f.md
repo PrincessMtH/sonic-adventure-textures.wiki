@@ -22,7 +22,7 @@ Direct variations of this texture include:
 ![ai128kabe06](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/ai128kabe06.png)<br>
 **NOTE:** This texture features extra details not present in the original, which may be sourced from another texture.
 
-All variations aside from d128side4f also appear in [[FINALEGG1]].
+All variations aside from d128side4f also appear in [[FINALEGG1]]. ai128kabe06 can be found in [[OBJ_FINALEGG]] as well.
 ## Sources
 ### Rusty3
 [![Rusty3](http://textures.forrest.cz/textures/library/metal/Rusty3.jpg)](http://textures.forrest.cz/index.php?spgmGal=metal&spgmPic=52)<br>This texture, found in the **[[Forrest Gump Texture Library]]**, was used to make d128side3f and all above variations. The Forrest Gump Texture Library is likely not the original source of this image, so this page will be updated in the future if the original is identified.

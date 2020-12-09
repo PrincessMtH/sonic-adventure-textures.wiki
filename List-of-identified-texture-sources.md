@@ -27,7 +27,7 @@ All volumes can be browsed at the [official website](https://www.sozaijiten.com/
 Volumes confirmed to have been used are:
 * **[[異彩辞典 VOL.1 〔くだもの・野菜編〕|Isaijiten Vol.1]]**<br>
 Isaijiten Vol. 1 (Fruits and Vegetables)<br>
-Can be browsed on [this unofficial site](https://books.maxiol.com/index.htm?&t=view1&id=1418&p=1).
+Can be browsed on [this unofficial site](https://books.maxiol.com/index.htm?&t=view1&id=1417&p=1).
 
 ## [[Forrest Gump Texture Library]]
 While likely not the original source, this library features multiple textures that were used. See the **[[Forrest Gump Texture Library]]** article for more information.
@@ -38,6 +38,7 @@ Can be browsed at [textures.forrest.cz](textures.forrest.cz).
 ### MIXA IMAGE LIBRARY
 Volumes confirmed to have been used are:
 * **[[MIXA IMAGE LIBRARY Vol.15　雲･空天才|MIXA Image Library Vol.15]]**<br>
+MIXA IMAGE LIBRARY Vol.15: Clouds and skies
 
 All volumes can be browsed at [designpocket.jp](https://designpocket.jp/sozaicd/category.aspx?m=list&c=1&s=1&brid=3).
 ## VOLT-AGE

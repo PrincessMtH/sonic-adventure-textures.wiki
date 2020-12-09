@@ -1,4 +1,3 @@
 **[[List of identified texture sources]]**
 
-**[[List of PVM archives (A-F)]]**<br>
-**[[List of PVM archives (G-Z)]]**
+**List of PVM archives - [[\(A-F\)|List of PVM archives (A-F)]], [[\(G-Z\)|List of PVM archives (G-Z)]]**

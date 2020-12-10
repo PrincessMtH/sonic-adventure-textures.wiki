@@ -1,0 +1,19 @@
+![Sozaijiten Vol.8 (Wall / Soil)](https://static.mercdn.net/item/detail/orig/photos/m75191334281_1.jpg)<br>
+**素材辞典 Vol.8 〈壁・土編〉** (Sozaijiten Vol. 8 (Walls & Soils)) is a texture library published by Datacraft under the [[Sozaijiten|List of identified texture sources#素材辞典 (Sozaijiten)]] series. Several textures in this library are used throughout _Sonic Adventure_.
+## Identified textures
+### SH006
+![SH006](http://i.sozaijiten.com/preview/990/99008006_PW.jpg)<br>
+| [![lmk_kabe1](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/lmk_kabe1.png)](s1w_05#lmk_kabe1 "lmk_kabe1") | [![lmk_kabe2](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/lmk_kabe2.png)](s1w_05#lmk_kabe2 "lmk_kabe2") | [![s1w_05](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/s1w_05.png)](s1w_05 "s1w_05") |
+| --- | --- | --- |
+### SH037
+![SH037](http://i.sozaijiten.com/preview/990/99008037_PW.jpg)<br>
+[![cas_iwa02](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/cas_iwa02.png)](cas_iwa02 "cas_iwa02")
+### SH040
+![SH040](http://i.sozaijiten.com/preview/990/99008040_PW.jpg)<br>
+| [![cas_iwa03](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/cas_iwa03.png)](cas_iwa03 "cas_iwa03") | [![mr_064f_tesuri](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/mr_064f_tesuri.png)](mr_064f_tesuri "mr_064f_tesuri") | [![mr_128k_chhashira](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/mr_128k_chhashira.png)](mr_128k_chhashira "mr_128k_chhashira") | [![mr_064k_chKABEKADO](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/mr_064k_chKABEKADO.png)](mr_064k_chKABEKADO "mr_064k_chKABEKADO") | [![mr_128k_chemepo](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/mr_128k_chemepo.png)](mr_128k_chemepo "mr_128k_chemepo") |
+| :---: | :---: | :---: | :---: | :---: |
+
+Suspected but unconfirmed:
+| [![ast_kabe01](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/ast_kabe01.png)](ast_kabe01 "ast_kabe01") | [![bst_wo](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/bst_wo.png)](ast_kabe01#bst_wo "bst_wo") | [![duw61](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/duw61.png)](ast_kabe01#duw61 "duw61") | [![ast_kabe21](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/ast_kabe21.png)](ast_kabe21 "ast_kabe21") |
+| :---: | :---: | :---: | :---: |
+

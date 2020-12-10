@@ -26,7 +26,7 @@ Sozaijiten Vol. 1 (Textures & Stones)
 * **[[素材辞典 Vol.8 〈壁・土編〉|Sozaijiten Vol.8]]**<br>
 Sozaijiten Vol. 8 (Walls & Soils)
 * **[[素材辞典 Vol.44 〈環境問題編〉|Sozaijiten Vol.44]]**<br>
-Sozaijiten Vol. 44 (Environmental Issues)
+Sozaijiten Vol. 44 (Environmental problems)
 
 All volumes can be browsed at the [official website](https://www.sozaijiten.com/cdrom/lineup.asp).
 ### 異彩辞典 (Isaijiten)

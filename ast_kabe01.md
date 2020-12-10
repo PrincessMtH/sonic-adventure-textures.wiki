@@ -11,6 +11,6 @@ Appears in the following PVM archives:
 * [[ADVSS00]]
 * [[ADVSS03]]
 ## Sources
-### SH040
+### SH040 (unconfirmed)
 ![SH040](http://i.sozaijiten.com/preview/990/99008040_PW.jpg)<br>
-From **[[素材辞典 Vol.8 〈壁・土編〉|Sozaijiten Vol.8]]**.
+This texture from **[[素材辞典 Vol.8 〈壁・土編〉|Sozaijiten Vol.8]]** is currently suspected to be the source, but it is as of yet unconfirmed.

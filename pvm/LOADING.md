@@ -2,4 +2,4 @@
 ## Textures
 
 | [![loading822a](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/loading822a.png)](loading822a "loading822a") | [![loading822b](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/loading822b.png)](loading822b "loading822b") | [![loadingback](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/loadingback.png)](loadingback "loadingback") |
- 
+| --- | --- | --- |

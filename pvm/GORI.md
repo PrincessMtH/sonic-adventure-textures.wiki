@@ -2,4 +2,4 @@
 ## Textures
 
 | [![gori_kao](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/gori_kao.png)](gori_kao "gori_kao") | [![gori_te](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/gori_te.png)](gori_te "gori_te") |
- 
+| --- | --- |

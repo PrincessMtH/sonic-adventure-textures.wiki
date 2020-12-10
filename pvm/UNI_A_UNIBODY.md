@@ -2,4 +2,4 @@
 ## Textures
 
 | [![uniboard](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/uniboard.png)](uniboard "uniboard") | [![ene_eye](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/ene_eye.png)](ene_eye "ene_eye") | [![unihead](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/unihead.png)](unihead "unihead") |
- 
+| --- | --- | --- |

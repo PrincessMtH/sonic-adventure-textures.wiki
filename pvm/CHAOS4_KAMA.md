@@ -2,4 +2,4 @@
 ## Textures
 
 | [![c4_tailat01](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/c4_tailat01.png)](c4_tailat01 "c4_tailat01") | [![c4_tailattame01](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/c4_tailattame01.png)](c4_tailattame01 "c4_tailattame01") |
- 
+| --- | --- |

@@ -2,4 +2,4 @@
 ## Textures
 
 | [![action_2](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/action_2.png)](action_2 "action_2") | [![minigame_0](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/minigame_0.png)](minigame_0 "minigame_0") | [![action_16](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/action_16.png)](action_16 "action_16") |
- 
+| --- | --- | --- |

@@ -2,4 +2,4 @@
 ## Textures
 
 | [![an_ke](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/an_ke.png)](an_ke "an_ke") | [![an_01](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/an_01.png)](an_01 "an_01") |
- 
+| --- | --- |

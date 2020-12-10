@@ -2,4 +2,4 @@
 ## Textures
 
 | [![c4wave](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/c4wave.png)](c4wave "c4wave") |
- 
+| --- |

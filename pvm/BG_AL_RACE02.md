@@ -2,4 +2,4 @@
 ## Textures
 
 | [![cr_scr2](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/cr_scr2.png)](cr_scr2 "cr_scr2") |
- 
+| --- |

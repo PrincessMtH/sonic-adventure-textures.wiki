@@ -2,4 +2,4 @@
 ## Textures
 
 | [![tutorial_k0](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/tutorial_k0.png)](tutorial_k0 "tutorial_k0") | [![tutorial_k1](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/tutorial_k1.png)](tutorial_k1 "tutorial_k1") | [![tutorial_k2](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/tutorial_k2.png)](tutorial_k2 "tutorial_k2") |
- 
+| --- | --- | --- |

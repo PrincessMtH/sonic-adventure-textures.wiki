@@ -2,4 +2,4 @@
 ## Textures
 
 | [![pal](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/pal.png)](pal "pal") |
- 
+| --- |

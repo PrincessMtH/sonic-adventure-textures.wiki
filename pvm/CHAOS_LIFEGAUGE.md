@@ -2,4 +2,4 @@
 ## Textures
 
 | [![target_hpbar](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/target_hpbar.png)](target_hpbar "target_hpbar") | [![target_hp](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/target_hp.png)](target_hp "target_hp") |
- 
+| --- | --- |

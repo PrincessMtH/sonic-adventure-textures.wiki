@@ -2,4 +2,4 @@
 ## Textures
 
 | [![st_064s_score](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/st_064s_score.png)](st_064s_score "st_064s_score") |
- 
+| --- |

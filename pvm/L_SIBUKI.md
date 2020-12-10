@@ -2,4 +2,4 @@
 ## Textures
 
 | [![620001](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/620001.png)](620001 "620001") | [![620002](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/620002.png)](620002 "620002") | [![620000](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/620000.png)](620000 "620000") |
- 
+| --- | --- | --- |

@@ -2,4 +2,4 @@
 ## Textures
 
 | [![score_back](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/score_back.png)](score_back "score_back") | [![score_back0_New](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/score_back0_New.png)](score_back0_New "score_back0_New") | [![score_back1](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/score_back1.png)](score_back1 "score_back1") |
- 
+| --- | --- | --- |

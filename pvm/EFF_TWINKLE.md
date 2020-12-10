@@ -2,4 +2,4 @@
 ## Textures
 
 | [![tp_kira01](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/tp_kira01.png)](tp_kira01 "tp_kira01") | [![tp_kira02](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/tp_kira02.png)](tp_kira02 "tp_kira02") | [![tp_kira03](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/tp_kira03.png)](tp_kira03 "tp_kira03") |
- 
+| --- | --- | --- |

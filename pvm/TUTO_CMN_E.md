@@ -2,4 +2,4 @@
 ## Textures
 
 | [![bar_ab](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/bar_ab.png)](bar_ab "bar_ab") | [![title_game_setu_e](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/title_game_setu_e.png)](title_game_setu_e "title_game_setu_e") | [![title_sousa_setu_e](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/title_sousa_setu_e.png)](title_sousa_setu_e "title_sousa_setu_e") |
- 
+| --- | --- | --- |

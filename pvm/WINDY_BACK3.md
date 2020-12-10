@@ -2,4 +2,4 @@
 ## Textures
 
 | [![sora60](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/sora60.png)](sora60 "sora60") | [![sw_nbg2](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/sw_nbg2.png)](sw_nbg2 "sw_nbg2") | [![windy3_nbg2](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/windy3_nbg2.png)](windy3_nbg2 "windy3_nbg2") |
- 
+| --- | --- | --- |

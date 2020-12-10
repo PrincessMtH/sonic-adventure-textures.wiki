@@ -2,4 +2,4 @@
 ## Textures
 
 | [![c7_watercolumn01](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/c7_watercolumn01.png)](c7_watercolumn01 "c7_watercolumn01") | [![c7_waterexplode01](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/c7_waterexplode01.png)](c7_waterexplode01 "c7_waterexplode01") | [![c7_waterexplode02](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/c7_waterexplode02.png)](c7_waterexplode02 "c7_waterexplode02") |
- 
+| --- | --- | --- |

@@ -2,4 +2,4 @@
 ## Textures
 
 | [![hyoji_pressstart](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/hyoji_pressstart.png)](hyoji_pressstart "hyoji_pressstart") |
- 
+| --- |

@@ -2,4 +2,4 @@
 ## Textures
 
 | [![egm01_jet01](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/egm01_jet01.png)](egm01_jet01 "egm01_jet01") | [![egm01_jet02](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/egm01_jet02.png)](egm01_jet02 "egm01_jet02") | [![egm01_jet03](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/egm01_jet03.png)](egm01_jet03 "egm01_jet03") |
- 
+| --- | --- | --- |

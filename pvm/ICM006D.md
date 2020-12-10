@@ -2,4 +2,4 @@
 ## Textures
 
 | [![kotori](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/kotori.png)](kotori "kotori") | [![kotori02](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/kotori02.png)](kotori02 "kotori02") |
- 
+| --- | --- |

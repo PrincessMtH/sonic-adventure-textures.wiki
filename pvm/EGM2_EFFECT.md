@@ -2,4 +2,4 @@
 ## Textures
 
 | [![chaoseme_b01](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/chaoseme_b01.png)](chaoseme_b01 "chaoseme_b01") | [![chaoseme_b02](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/chaoseme_b02.png)](chaoseme_b02 "chaoseme_b02") | [![chaoseme_b03](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/chaoseme_b03.png)](chaoseme_b03 "chaoseme_b03") |
- 
+| --- | --- | --- |

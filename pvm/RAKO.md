@@ -2,4 +2,4 @@
 ## Textures
 
 | [![rako_karada](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/rako_karada.png)](rako_karada "rako_karada") | [![rako_asi](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/rako_asi.png)](rako_asi "rako_asi") | [![rako_parts](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/rako_parts.png)](rako_parts "rako_parts") | [![rako_kao](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/rako_kao.png)](rako_kao "rako_kao") |
- 
+| --- | --- | --- | --- |

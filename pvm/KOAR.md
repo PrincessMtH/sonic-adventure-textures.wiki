@@ -2,4 +2,4 @@
 ## Textures
 
 | [![koar_mimi](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/koar_mimi.png)](koar_mimi "koar_mimi") | [![koar_kao](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/koar_kao.png)](koar_kao "koar_kao") | [![koar_te](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/koar_te.png)](koar_te "koar_te") | [![koar_karada](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/koar_karada.png)](koar_karada "koar_karada") |
- 
+| --- | --- | --- | --- |

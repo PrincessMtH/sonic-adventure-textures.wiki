@@ -2,4 +2,4 @@
 ## Textures
 
 | [![c2tx_brain](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/c2tx_brain.png)](c2tx_brain "c2tx_brain") | [![c2tx_eye1](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/c2tx_eye1.png)](c2tx_eye1 "c2tx_eye1") | [![c2tx_mizu0](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/c2tx_mizu0.png)](c2tx_mizu0 "c2tx_mizu0") |
- 
+| --- | --- | --- |

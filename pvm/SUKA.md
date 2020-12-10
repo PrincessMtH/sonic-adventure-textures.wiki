@@ -2,4 +2,4 @@
 ## Textures
 
 | [![suka_karada](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/suka_karada.png)](suka_karada "suka_karada") | [![suka_kao](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/suka_kao.png)](suka_kao "suka_kao") | [![suka_mimi](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/suka_mimi.png)](suka_mimi "suka_mimi") | [![suka_te](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/suka_te.png)](suka_te "suka_te") |
- 
+| --- | --- | --- | --- |

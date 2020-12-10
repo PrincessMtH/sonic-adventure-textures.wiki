@@ -2,4 +2,4 @@
 ## Textures
 
 | [![fine_sky_ref](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/fine_sky_ref.png)](fine_sky_ref "fine_sky_ref") | [![black](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/black.png)](black "black") |
- 
+| --- | --- |

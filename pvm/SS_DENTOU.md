@@ -2,4 +2,4 @@
 ## Textures
 
 | [![dentoukasa](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/dentoukasa.png)](dentoukasa "dentoukasa") | [![dentou_d](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/dentou_d.png)](dentou_d "dentou_d") | [![dentou_n](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/dentou_n.png)](dentou_n "dentou_n") |
- 
+| --- | --- | --- |

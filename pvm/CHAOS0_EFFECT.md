@@ -2,4 +2,4 @@
 ## Textures
 
 | [![panlight](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/panlight.png)](panlight "panlight") | [![spotlight0](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/spotlight0.png)](spotlight0 "spotlight0") |
- 
+| --- | --- |

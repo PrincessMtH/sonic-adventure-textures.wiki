@@ -2,4 +2,4 @@
 ## Textures
 
 | [![egm2_shock](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/egm2_shock.png)](egm2_shock "egm2_shock") |
- 
+| --- |

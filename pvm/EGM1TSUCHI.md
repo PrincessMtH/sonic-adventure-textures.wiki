@@ -2,4 +2,4 @@
 ## Textures
 
 | [![egm01tsuchi02](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/egm01tsuchi02.png)](egm01tsuchi02 "egm01tsuchi02") | [![egm01tsuchi01](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/egm01tsuchi01.png)](egm01tsuchi01 "egm01tsuchi01") |
- 
+| --- | --- |

@@ -2,4 +2,4 @@
 ## Textures
 
 | [![usa_karada](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/usa_karada.png)](usa_karada "usa_karada") | [![usa_kao](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/usa_kao.png)](usa_kao "usa_kao") | [![usa_mimi](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/usa_mimi.png)](usa_mimi "usa_mimi") | [![usa_parts](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/usa_parts.png)](usa_parts "usa_parts") |
- 
+| --- | --- | --- | --- |

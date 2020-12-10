@@ -2,4 +2,4 @@
 ## Textures
 
 | [![bombbody](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/bombbody.png)](bombbody "bombbody") | [![fuse](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/fuse.png)](fuse "fuse") |
- 
+| --- | --- |

@@ -2,4 +2,4 @@
 ## Textures
 
 | [![SNAP019](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/SNAP019.png)](SNAP019 "SNAP019") |
- 
+| --- |

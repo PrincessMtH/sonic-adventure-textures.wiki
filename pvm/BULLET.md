@@ -2,4 +2,4 @@
 ## Textures
 
 | [![tama7](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/tama7.png)](tama7 "tama7") | [![tama6](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/tama6.png)](tama6 "tama6") | [![tama8](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/tama8.png)](tama8 "tama8") | [![tama9](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/tama9.png)](tama9 "tama9") |
- 
+| --- | --- | --- | --- |

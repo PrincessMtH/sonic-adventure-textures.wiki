@@ -2,4 +2,4 @@
 ## Textures
 
 | [![zou_kao](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/zou_kao.png)](zou_kao "zou_kao") | [![zou_hana](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/zou_hana.png)](zou_hana "zou_hana") | [![zou_mimi](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/zou_mimi.png)](zou_mimi "zou_mimi") |
- 
+| --- | --- | --- |

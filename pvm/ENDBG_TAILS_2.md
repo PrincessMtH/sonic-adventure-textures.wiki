@@ -2,4 +2,4 @@
 ## Textures
 
 | [![t_ev020](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/t_ev020.png)](t_ev020 "t_ev020") | [![t_ev021](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/t_ev021.png)](t_ev021 "t_ev021") | [![t_ev022](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/t_ev022.png)](t_ev022 "t_ev022") | [![t_ev023](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/t_ev023.png)](t_ev023 "t_ev023") |
- 
+| --- | --- | --- | --- |

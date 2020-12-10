@@ -2,4 +2,4 @@
 ## Textures
 
 | [![adx_rogo](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/adx_rogo.png)](adx_rogo "adx_rogo") | [![end_teamlogo](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/end_teamlogo.png)](end_teamlogo "end_teamlogo") | [![mpeg_rogo](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/mpeg_rogo.png)](mpeg_rogo "mpeg_rogo") | [![studio_rogo](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/studio_rogo.png)](studio_rogo "studio_rogo") |
- 
+| --- | --- | --- | --- |

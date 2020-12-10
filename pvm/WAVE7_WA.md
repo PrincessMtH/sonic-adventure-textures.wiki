@@ -2,4 +2,4 @@
 ## Textures
 
 | [![w_wave](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/w_wave.png)](w_wave "w_wave") |
- 
+| --- |

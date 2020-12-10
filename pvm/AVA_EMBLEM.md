@@ -2,4 +2,4 @@
 ## Textures
 
 | [![embrem](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/embrem.png)](embrem "embrem") | [![fs_kakeru](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/fs_kakeru.png)](fs_kakeru "fs_kakeru") |
- 
+| --- | --- |

@@ -2,4 +2,4 @@
 ## Textures
 
 | [![a_shock](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/a_shock.png)](a_shock "a_shock") | [![a_heart2](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/a_heart2.png)](a_heart2 "a_heart2") | [![a_piyo01](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/a_piyo01.png)](a_piyo01 "a_piyo01") | [![a_piyo02](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/a_piyo02.png)](a_piyo02 "a_piyo02") |
- 
+| --- | --- | --- | --- |

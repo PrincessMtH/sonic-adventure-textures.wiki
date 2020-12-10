@@ -2,4 +2,4 @@
 ## Textures
 
 | [![lion_karada](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/lion_karada.png)](lion_karada "lion_karada") | [![lion_asi](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/lion_asi.png)](lion_asi "lion_asi") | [![lion_kao](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/lion_kao.png)](lion_kao "lion_kao") | [![lion_tate](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/lion_tate.png)](lion_tate "lion_tate") |
- 
+| --- | --- | --- | --- |

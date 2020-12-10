@@ -2,4 +2,4 @@
 ## Textures
 
 | [![c0tx_warter](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/c0tx_warter.png)](c0tx_warter "c0tx_warter") |
- 
+| --- |

@@ -2,4 +2,4 @@
 ## Textures
 
 | [![capturebeam](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/capturebeam.png)](capturebeam "capturebeam") |
- 
+| --- |

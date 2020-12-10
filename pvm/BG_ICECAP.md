@@ -2,4 +2,4 @@
 ## Textures
 
 | [![kmodas01](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/kmodas01.png)](kmodas01 "kmodas01") | [![z_yukis22](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/z_yukis22.png)](z_yukis22 "z_yukis22") | [![sno_h_kumo01](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/sno_h_kumo01.png)](sno_h_kumo01 "sno_h_kumo01") | [![snow_h_ao01](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/snow_h_ao01.png)](snow_h_ao01 "snow_h_ao01") |
- 
+| --- | --- | --- | --- |

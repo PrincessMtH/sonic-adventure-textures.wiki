@@ -2,4 +2,4 @@
 ## Textures
 
 | [![wara_karada](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/wara_karada.png)](wara_karada "wara_karada") | [![wara_kao](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/wara_kao.png)](wara_kao "wara_kao") | [![wara_mimi](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/wara_mimi.png)](wara_mimi "wara_mimi") | [![wara_asi](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/wara_asi.png)](wara_asi "wara_asi") |
- 
+| --- | --- | --- | --- |

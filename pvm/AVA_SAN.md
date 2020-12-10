@@ -2,4 +2,4 @@
 ## Textures
 
 | [![st_san](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/st_san.png)](st_san "st_san") | [![st_san_s](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/st_san_s.png)](st_san_s "st_san_s") |
- 
+| --- | --- |

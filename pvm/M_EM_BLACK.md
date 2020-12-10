@@ -2,4 +2,4 @@
 ## Textures
 
 | [![mr_064s_emeblack](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/mr_064s_emeblack.png)](mr_064s_emeblack "mr_064s_emeblack") |
- 
+| --- |

@@ -2,4 +2,4 @@
 ## Textures
 
 | [![ss_b_kado](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/ss_b_kado.png)](ss_b_kado "ss_b_kado") | [![ss_b_naka](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/ss_b_naka.png)](ss_b_naka "ss_b_naka") |
- 
+| --- | --- |

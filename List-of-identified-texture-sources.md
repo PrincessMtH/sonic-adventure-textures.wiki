@@ -32,7 +32,7 @@ All volumes can be browsed at the [official website](https://www.sozaijiten.com/
 ### 異彩辞典 (Isaijiten)
 Volumes confirmed to have been used are:
 * **[[異彩辞典 VOL.1 〔くだもの・野菜編〕|Isaijiten Vol.1]]**<br>
-Isaijiten Vol. 1 (Fruits and Vegetables)<br>
+Isaijiten Vol. 1 (Fruits & Vegetables)<br>
 Can be browsed on [this unofficial site](https://books.maxiol.com/index.htm?&t=view1&id=1417&p=1).
 
 ## [[Forrest Gump Texture Library]]

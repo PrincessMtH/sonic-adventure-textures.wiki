@@ -4,7 +4,7 @@ Welcome to the **sonic-adventure-textures** wiki! This wiki is still under activ
 * [[Forrest Gump Texture Library]]
 * [[AVA_BACK]]
 * [[grass0_t]]
-* [[d128shatter2f]]
+* [[sea2_3]]
 * [[d128side3f]]
 
 ### How to contribute

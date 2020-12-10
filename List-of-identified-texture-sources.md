@@ -22,9 +22,9 @@ Previews of textures for each volume can be browsed at [http://a-z.jp/RF/C/CINEM
 ### 素材辞典 (Sozaijiten)
 Volumes confirmed to have been used are:
 * **[[素材辞典 Vol.1 〈テクスチャー・石編〉|Sozaijiten Vol.1]]**<br>
-Sozaijiten Vol. 1 (Texture / Stone)
+Sozaijiten Vol. 1 (Textures & Stones)
 * **[[素材辞典 Vol.8 〈壁・土編〉|Sozaijiten Vol.8]]**<br>
-Sozaijiten Vol. 8 (Wall / Soil)
+Sozaijiten Vol. 8 (Walls & Soils)
 * **[[素材辞典 Vol.44 〈環境問題編〉|Sozaijiten Vol.44]]**<br>
 Sozaijiten Vol. 44 (Environmental Issues)
 

@@ -10,6 +10,8 @@ While there does not appear to be any official way to purchase new copies of CDs
 Volumes confirmed to have been used are:
 * **[[バックの鉄人Vol.5 世界の壁・樹木・タイル・岩・土・空・各種素材100 ACT2|Back no Tetsujin Vol.5]]**<br>
 (Vol. 5: Walls of the world, trees, tiles, rock, soil and sky ACT 2)
+* **[[バックの鉄人Vol.6 世界の壁・樹木・タイル・岩・土・空・各種素材100 ACT3|Back no Tetsujin Vol.6]]**<br>
+(Vol. 6: Walls of the world, trees, tiles, rock, soil and sky ACT 3)
 * **[[バックの鉄人Vol.10 世界の壁・樹木・タイル・岩・土・空・各種素材100 ACT4|Back no Tetsujin Vol.10]]**<br>
 (Vol. 10: Walls of the world, trees, tiles, rock, soil and sky ACT 4)
 * **[[バックの鉄人Vol.11 皮・布などのファブリック・各種素材100|Back no Tetsujin Vol.11]]**<br>
@@ -21,6 +23,10 @@ Previews of textures for each volume can be browsed at [http://a-z.jp/RF/C/CINEM
 Volumes confirmed to have been used are:
 * **[[素材辞典 Vol.1 〈テクスチャー・石編〉|Sozaijiten Vol.1]]**<br>
 Sozaijiten Vol. 1 (Texture / Stone)
+* **[[素材辞典 Vol.8 〈壁・土編〉|Sozaijiten Vol.8]]**<br>
+Sozaijiten Vol. 8 (Wall / Soil)
+* **[[素材辞典 Vol.44 〈環境問題編〉|Sozaijiten Vol.44]]**<br>
+Sozaijiten Vol. 44 (Environmental Issues)
 
 All volumes can be browsed at the [official website](https://www.sozaijiten.com/cdrom/lineup.asp).
 ### 異彩辞典 (Isaijiten)
@@ -33,7 +39,13 @@ Can be browsed on [this unofficial site](https://books.maxiol.com/index.htm?&t=v
 While likely not the original source, this library features multiple textures that were used. See the **[[Forrest Gump Texture Library]]** article for more information.
 
 Can be browsed at [textures.forrest.cz](textures.forrest.cz).
+## IMAGE LAND
+### 新シリーズ (New Series)
+Volumes confirmed to have been used are:
+* **[[バックグラウンド3（樹皮・石）|Image Land Backgrounds Vol.3]]**<br>
+Backgrounds 3 (Bark & stone)
 
+All volumes can be browsed at [the official website](http://www.imageland.jp/iml/sozai/).
 ## SourceNext
 ### MIXA IMAGE LIBRARY
 Volumes confirmed to have been used are:

@@ -8,7 +8,7 @@ Used for backgrounds and promotional material.
 See **[[AVA_BACK|AVA_BACK#SKY01001]]**.
 ### SKY01012
 ![SKY01012](https://i.imagenavi.jp/preview/100/10001132_PW.jpg)<br>
-| [![ecsc_s_hareskya](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/ecsc_s_hareskya.png)](ecsc_s_hareskya "ecsc_s_hareskya") | [![ecsc_s_haresky](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/ecsc_s_haresky.png)](ecsc_s_hareskya#ecsc_s_haresky "ecsc_s_haresky") |
+| [![ecsc_s_hareskya](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/ecsc_s_hareskya.png)](stsc_s_haresky#ecsc_s_hareskya "ecsc_s_hareskya") | [![ecsc_s_haresky](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/ecsc_s_haresky.png)](stsc_s_haresky#ecsc_s_haresky "ecsc_s_haresky") |
 | :---: | :---: |
 | [![stsc_s_haresky](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/stsc_s_haresky.png)](stsc_s_haresky "stsc_s_haresky") | [![mr_064o_sora](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/mr_064o_sora.png)](stsc_s_haresky#mr_064o_sora "mr_064o_sora") |
 ### SKY01060

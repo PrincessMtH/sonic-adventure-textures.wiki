@@ -1,3 +1,5 @@
+# NOTE: This page has been abandoned and moved to [[AVA_GTITLE0#AVA_GTITLE0_E]].
+
 ## Textures
 
 | [![game_title_intr_0](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/game_title_intr_0.png)](game_title_intr_0 "game_title_intr_0") | [![game_title_intr_2](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/game_title_intr_2.png)](game_title_intr_2 "game_title_intr_2") | [![game_title_intr_4](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/game_title_intr_4.png)](game_title_intr_4 "game_title_intr_4")<br>[![game_title_intr_5](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/game_title_intr_5.png)](game_title_intr_5 "game_title_intr_5") |

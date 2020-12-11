@@ -6,4 +6,6 @@
 | [![t_advlogo_l](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/t_advlogo_l.png)](t_advlogo_l "t_advlogo_l") | [![t_advlogo_r](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/t_advlogo_r.png)](t_advlogo_r "t_advlogo_r") | [![hyoji_pressstart](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/hyoji_pressstart.png)](hyoji_pressstart "hyoji_pressstart") |
 | [![t_legal00](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/t_legal00.png)](t_legal00 "t_legal00") | [![t_legal11](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/t_legal11.png)](t_legal11 "t_legal11") | [![t_legal22](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/t_legal22.png)](t_legal22 "t_legal22") |
 | [![t_teamlogo](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/t_teamlogo.png)](t_teamlogo "t_teamlogo") |
- 
+
+## Sources
+For information on the top part of the background, see [[AVA_BACK]].

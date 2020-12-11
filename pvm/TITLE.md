@@ -6,3 +6,12 @@
 | [![beta_title3](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/beta_title3.png)](beta_title3 "beta_title3") | [![beta_title4](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/beta_title4.png)](beta_title4 "beta_title4") | [![beta_title5](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/beta_title5.png)](beta_title5 "beta_title5") |
 ## Sources
 For information on the top part of the background, see [[AVA_BACK]].
+### Fonts
+![DF Gothic W10](https://render05.fontshop.com/fonts/font_rend.php?t=pc&id=e5a324164715d77db946d39e98e89e45&w=480&rt=%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF+%E3%82%A2%E3%83%89%E3%83%99%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC&rs=32&fg=000000&bg=ffffff)<br>
+The "ソニック アドベンチャー" text is written in **DF Gothic EB** or **DF Gothic W10**.
+
+![Arial Black](https://render.myfonts.net/fonts/font_rend.php?id=6b34a71f2b6076c46a77ddc47b108a2a&rt=PressStartButton&rs=32&w=401&nie=true&fg=000000&bg=FFFFFF)<br>
+The "PressStartButton" text is written in **Arial Black**.
+
+![Rodin EB](http://file.mth.moe/sega1998_rodin.png?)<br>
+The "© SEGA ENTERPRISES, LTD., 1998" text is written in **Rodin EB**.

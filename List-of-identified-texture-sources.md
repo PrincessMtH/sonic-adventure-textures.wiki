@@ -50,7 +50,7 @@ All volumes can be browsed at [the official website](http://www.imageland.jp/iml
 ### MIXA IMAGE LIBRARY
 Volumes confirmed to have been used are:
 * **[[MIXA IMAGE LIBRARY Vol.15　雲･空天才|MIXA Image Library Vol.15]]**<br>
-MIXA IMAGE LIBRARY Vol.15: Clouds and skies
+MIXA IMAGE LIBRARY Vol.15: Poetic Impression on the Sky and Clouds
 
 All volumes can be browsed at [designpocket.jp](https://designpocket.jp/sozaicd/category.aspx?m=list&c=1&s=1&brid=3).
 ## VOLT-AGE

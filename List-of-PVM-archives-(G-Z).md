@@ -90,7 +90,7 @@ For files starting with A-F, check out [[List of PVM archives (A-F)]].
 | [[MINI_CART06]] |
 | [[MIZUBASIRA]] |
 | [[MOGU]] |
-| [[MOGURATATAKI]] |
+| [[MOGURATATAKI]] | Hedgehog Hammer |
 | [[MONORAIL]] |
 | [[MONOSTATION]] |
 | [[MOUNTAIN01]] |

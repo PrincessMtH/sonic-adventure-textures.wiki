@@ -5,19 +5,19 @@ For files starting with G-Z, check out [[List of PVM archives (G-Z)]].
 | --- | --- |
 | [[A_HEAD]] |
 | [[A_MASTER]] |
-| [[ADV_EC00]] |
-| [[ADV_EC01]] |
-| [[ADV_EC02]] |
-| [[ADV_EC03]] |
-| [[ADV_EC04]] |
-| [[ADV_EC05]] |
-| [[ADV_EC30]] |
-| [[ADV_EC31]] |
-| [[ADV_EC32]] |
-| [[ADV_EC33]] |
-| [[ADV_EC34]] |
-| [[ADV_EC35]] |
-| [[ADV_EC36]] |
+| [[ADV_EC00]] | Egg Carrier: Deck (untransformed) |
+| [[ADV_EC01]] | Egg Carrier: Bridge (transformed) |
+| [[ADV_EC02]] | Egg Carrier: Deck (transformed) |
+| [[ADV_EC03]] | Egg Carrier: Captain Room |
+| [[ADV_EC04]] | Egg Carrier: Private Room |
+| [[ADV_EC05]] | Egg Carrier: Pool |
+| [[ADV_EC30]] | Egg Carrier: Arsenal |
+| [[ADV_EC31]] | Egg Carrier: Hall |
+| [[ADV_EC32]] | Egg Carrier: Hedgehog Hammer |
+| [[ADV_EC33]] | Egg Carrier: Prison Hall |
+| [[ADV_EC34]] | Egg Carrier: Water Tank |
+| [[ADV_EC35]] | Egg Carrier: Warp Hall |
+| [[ADV_EC36]] | Egg Carrier: Gamma cutscene room (Unused, identical to PVME101FACTORY) |
 | [[ADV_MR00]] | Mystic Ruins: Station area |
 | [[ADV_MR01]] | Mystic Ruins: Emerald shrine area |
 | [[ADV_MR02]] | Mystic Ruins: Jungle area |
@@ -174,20 +174,20 @@ For files starting with G-Z, check out [[List of PVM archives (G-Z)]].
 | [[E_SNAKE]] |
 | [[E_SNOWMAN]] |
 | [[EC_ACTDOOR]] |
-| [[EC_ALIFE]] |
+| [[EC_ALIFE]] | Egg Carrier: Chao garden warp |
 | [[EC_BG]] |
-| [[EC_BOAT]] |
+| [[EC_BOAT]] | Egg Carrier - Station Square travel boat |
 | [[EC_CLOUDS]] |
 | [[EC_EGGLIFT]] |
-| [[EC_IKADA]] |
+| [[EC_IKADA]] | Egg Carrier - Mystic Ruins travel raft |
 | [[EC_LIGHT]] |
-| [[EC_SEA]] |
-| [[EC_SKY]] |
+| [[EC_SEA]] | Egg Carrier: Sky, sun & sea |
+| [[EC_SKY]] | Egg Carrier: Overcast sky |
 | [[EC_STATION]] |
-| [[EC_TARAI]] |
-| [[EC_TORNADO]] |
-| [[EC_TRANSFORM]] |
-| [[EC_WATER]] |
+| [[EC_TARAI]] | Egg Carrier: Secret password entry |
+| [[EC_TORNADO]] | Egg Carrier: Crashed Tornado 2 |
+| [[EC_TRANSFORM]] | Egg Carrier: Transformation cutscenes |
+| [[EC_WATER]] | Egg Carrier: Water for pool & water tank |
 | [[EDV_K_HLIFT]] |
 | [[EDV_S_STDOOR]] |
 | [[EFF_C7_BUBBLE]] |
@@ -224,7 +224,7 @@ For files starting with G-Z, check out [[List of PVM archives (G-Z)]].
 | [[EGM3CHIKEI]] |
 | [[EGM3MDL]] |
 | [[EGM3SPR]] |
-| [[EMBLEM]] |
+| [[EMBLEM]] | Adventure Field emblem |
 | [[EME_KIRAN]] |
 | [[ENDBG_AMY_0]] |
 | [[ENDBG_AMY_1]] |

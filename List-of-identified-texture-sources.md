@@ -56,6 +56,5 @@ All volumes can be browsed at [designpocket.jp](https://designpocket.jp/sozaicd/
 ## VOLT-AGE
 ### バックの鬼 (Back no Oni)
 Volumes confirmed to have been used are:
-* **[[バックの鬼 Blue|Back no Oni Blue]]**
-
-There is currently no known way to browse this library.
+* **[[バックの鬼 Blue|Back no Oni Blue]]**<br>
+Can be downloaded from [archive.org](https://archive.org/details/bakku-no-oni-blue).

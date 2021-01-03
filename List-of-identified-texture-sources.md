@@ -35,6 +35,15 @@ Volumes confirmed to have been used are:
 Isaijiten Vol. 1 (Fruits & Vegetables)<br>
 Can be browsed on [this unofficial site](https://books.maxiol.com/index.htm?&t=view1&id=1417&p=1).
 
+## DesignEXchange
+Formerly **A&P Coordinator Japan**.
+### バックの鬼 (Back no Oni)
+Volumes confirmed* to have been used are:
+* **[[バックの鬼 Blue|Back no Oni Blue]]**<br>
+Can be downloaded from [archive.org](https://archive.org/details/bakku-no-oni-blue).
+
+*note: the texture previously thought to be included in this volume was found not to be part of it.
+
 ## [[Forrest Gump Texture Library]]
 While likely not the original source, this library features multiple textures that were used. See the **[[Forrest Gump Texture Library]]** article for more information.
 
@@ -53,8 +62,3 @@ Volumes confirmed to have been used are:
 MIXA IMAGE LIBRARY Vol.15: Poetic Impression on the Sky and Clouds
 
 All volumes can be browsed at [designpocket.jp](https://designpocket.jp/sozaicd/category.aspx?m=list&c=1&s=1&brid=3).
-## VOLT-AGE
-### バックの鬼 (Back no Oni)
-Volumes confirmed to have been used are:
-* **[[バックの鬼 Blue|Back no Oni Blue]]**<br>
-Can be downloaded from [archive.org](https://archive.org/details/bakku-no-oni-blue).

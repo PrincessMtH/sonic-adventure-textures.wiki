@@ -54,7 +54,7 @@ Volumes confirmed to have been used are:
 * **[[バックグラウンド3（樹皮・石）|Image Land Backgrounds Vol.3]]**<br>
 Backgrounds 3 (Bark & stone)
 
-All volumes can be browsed at [the official website](http://www.imageland.jp/iml/sozai/).
+All volumes can be browsed at [the official website](http://www.imageland.jp/iml/sozai/) and [designpocket.jp](https://designpocket.jp/sozaicd/category.aspx?m=list&c=1&s=1&brid=8).
 ## SourceNext
 ### MIXA IMAGE LIBRARY
 Volumes confirmed to have been used are:

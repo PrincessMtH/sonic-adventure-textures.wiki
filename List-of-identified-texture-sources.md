@@ -39,10 +39,8 @@ Can be browsed on [this unofficial site](https://books.maxiol.com/index.htm?&t=v
 Formerly **A&P Coordinator Japan**.
 ### バックの鬼 (Back no Oni)
 Volumes confirmed* to have been used are:
-* **[[バックの鬼 Blue|Back no Oni Blue]]**<br>
-Can be downloaded from [archive.org](https://archive.org/details/bakku-no-oni-blue).
-
-*note: the texture previously thought to be included in this volume was found not to be part of it.
+* **[[バックの鬼 寂2|Back no Oni SABI2]]**<br>
+Can be browsed at [a-z.jp](http://a-z.jp/RF/D/DEX/BACK/SABI2/BACK.html).
 
 ## [[Forrest Gump Texture Library]]
 While likely not the original source, this library features multiple textures that were used. See the **[[Forrest Gump Texture Library]]** article for more information.

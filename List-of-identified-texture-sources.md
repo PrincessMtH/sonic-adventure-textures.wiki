@@ -25,6 +25,8 @@ Volumes confirmed to have been used are:
 Sozaijiten Vol. 1 (Textures & Stones)
 * **[[素材辞典 Vol.8 〈壁・土編〉|Sozaijiten Vol.8]]**<br>
 Sozaijiten Vol. 8 (Walls & Soils)
+* **[[素材辞典 Vol.13 〈葉・葉脈編〉|Sozaijiten Vol.13]]**<br>
+Sozaijiten Vol. 13 (Leaves & Leaf veins)
 * **[[素材辞典 Vol.44 〈環境問題編〉|Sozaijiten Vol.44]]**<br>
 Sozaijiten Vol. 44 (Environmental problems)
 
@@ -38,14 +40,30 @@ Can be browsed on [this unofficial site](https://books.maxiol.com/index.htm?&t=v
 ## DesignEXchange
 Formerly **A&P Coordinator Japan**.
 ### バックの鬼 (Back no Oni)
-Volumes confirmed* to have been used are:
+Volumes confirmed to have been used are:
+* **[[バックの鬼 寂|Back no Oni SABI]]**<br>
+Back no Oni SABI
 * **[[バックの鬼 寂2|Back no Oni SABI2]]**<br>
-Can be browsed at [a-z.jp](http://a-z.jp/RF/D/DEX/BACK/SABI2/BACK.html).
+Back no Oni SABI2
+* **[[バックの鬼 寂4|Back no Oni SABI4]]**<br>
+Back no Oni SABI4
+
+Can be browsed at [http://a-z.jp/RF/D/DEX/BACK/SABI/BACK.html](http://a-z.jp/RF/D/DEX/BACK/SABI2/BACK.html) (replace 'SABI' with 'SABI2' or 'SABI4' respectively).
 
 ## [[Forrest Gump Texture Library]]
 While likely not the original source, this library features multiple textures that were used. See the **[[Forrest Gump Texture Library]]** article for more information.
 
 Can be browsed at [textures.forrest.cz](textures.forrest.cz).
+## HFS Stock
+Also known as **Hachinohe Firmware System Co., Ltd**.
+### Photo Material
+Volumes confirmed to have been used are:
+* **[[PHOTO MATERIAL 2 STONE.2]]**
+* **[[PHOTO MATERIAL 14 SABI.1]]**
+* **[[PHOTO MATERIAL 15 SABI.2]]**
+
+Previews of all volumes can be seen [[here|https://github.com/PrincessMtH/sonic-adventure-textures/tree/main/sources/imagemore-hfs]], sourced from a redistribution by Imagemore.
+
 ## IMAGE LAND
 ### 新シリーズ (New Series)
 Volumes confirmed to have been used are:

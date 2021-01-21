@@ -71,6 +71,12 @@ Volumes confirmed to have been used are:
 Backgrounds 3 (Bark & stone)
 
 All volumes can be browsed at [the official website](http://www.imageland.jp/iml/sozai/) and [designpocket.jp](https://designpocket.jp/sozaicd/category.aspx?m=list&c=1&s=1&brid=8).
+## ISHII
+### VisualDisk
+Volumes confirmed to have been used are:
+* **[[VisualDisk N-2 雲 Clouds|VisualDisk N-2 Clouds]]**
+
+All volumes can be browsed at [an archived version of the official website](http://web.archive.org/web/*/http://www.ieps.co.jp/ishii/v_disc/vdtop01.html).
 ## SourceNext
 ### MIXA IMAGE LIBRARY
 Volumes confirmed to have been used are:

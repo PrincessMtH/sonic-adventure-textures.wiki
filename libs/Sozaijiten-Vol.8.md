@@ -16,4 +16,13 @@
 Suspected but unconfirmed:
 | [![ast_kabe01](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/ast_kabe01.png)](ast_kabe01 "ast_kabe01") | [![bst_wo](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/bst_wo.png)](ast_kabe01#bst_wo "bst_wo") | [![duw61](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/duw61.png)](ast_kabe01#duw61 "duw61") | [![ast_kabe21](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/ast_kabe21.png)](ast_kabe21 "ast_kabe21") |
 | :---: | :---: | :---: | :---: |
-
+### SH109
+![SH109](http://i.sozaijiten.com/preview/990/99008109_PW.jpg)<br>
+[![m128_cos026](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/m128_cos026.png)](m128_cos026 "m128_cos026")
+### SH110
+![SH110](http://i.sozaijiten.com/preview/990/99008110_PW.jpg)<br>
+[![am_sea17_128](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/am_sea17_128.png)](am_sea17_128 "am_sea17_128")
+### SH119
+![SH119](http://i.sozaijiten.com/preview/990/99008119_PW.jpg)<br>
+| [![am_sea10_128](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/am_sea10_128.png)](am_sea10_128 "am_sea10_128") | [![am_sea12_128](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/am_sea12_128.png)](am_sea12_128 "am_sea12_128") |
+| :---: | :---: |

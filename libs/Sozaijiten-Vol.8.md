@@ -5,6 +5,16 @@
 ![SH006](http://i.sozaijiten.com/preview/990/99008006_PW.jpg)<br>
 | [![lmk_kabe1](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/lmk_kabe1.png)](s1w_05#lmk_kabe1 "lmk_kabe1") | [![lmk_kabe2](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/lmk_kabe2.png)](s1w_05#lmk_kabe2 "lmk_kabe2") | [![s1w_05](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/s1w_05.png)](s1w_05 "s1w_05") |
 | --- | --- | --- |
+### SH026
+![SH026](http://i.sozaijiten.com/preview/990/99008026_PW.jpg)<br>
+[![cas_m_kabe01](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/cas_m_kabe01.png)](cas_m_kabe01 "cas_m_kabe01")
+### SH027
+![SH027](http://i.sozaijiten.com/preview/990/99008027_PW.jpg)<br>
+[![cas_m_kabe02](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/cas_m_kabe02.png)](cas_m_kabe02 "cas_m_kabe02")
+### SH028
+![SH028](http://i.sozaijiten.com/preview/990/99008028_PW.jpg)<br>
+Suspected but unconfirmed:<br>
+[![cas_m_kabe03](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/cas_m_kabe03.png)](cas_m_kabe03 "cas_m_kabe03")
 ### SH037
 ![SH037](http://i.sozaijiten.com/preview/990/99008037_PW.jpg)<br>
 [![cas_iwa02](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/cas_iwa02.png)](cas_iwa02 "cas_iwa02")

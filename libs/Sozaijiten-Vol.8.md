@@ -1,4 +1,4 @@
-![Sozaijiten Vol.8 (Wall / Soil)](https://static.mercdn.net/item/detail/orig/photos/m75191334281_1.jpg)<br>
+<img src="https://static.mercdn.net/item/detail/orig/photos/m75191334281_1.jpg" alt="Sozaijiten Vol.8 (Wall / Soil)" width=500><br>
 **素材辞典 Vol.8 〈壁・土編〉** (Sozaijiten Vol. 8 (Walls & Soils)) is a texture library published by Datacraft under the [[Sozaijiten|List of identified texture sources#素材辞典 (Sozaijiten)]] series. Several textures in this library are used throughout _Sonic Adventure_.
 ## Identified textures
 ### SH006

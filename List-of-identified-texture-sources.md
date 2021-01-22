@@ -43,12 +43,16 @@ Formerly **A&P Coordinator Japan**.
 Volumes confirmed to have been used are:
 * **[[バックの鬼 寂|Back no Oni SABI]]**<br>
 Back no Oni SABI
+* **[[バックの鬼 侘|Back no Oni WABI]]**<br>
+Back no Oni WABI
 * **[[バックの鬼 寂2|Back no Oni SABI2]]**<br>
 Back no Oni SABI2
+* **[[バックの鬼 煌|Back no Oni KOH]]**<br>
+Back no Oni KOH
 * **[[バックの鬼 寂4|Back no Oni SABI4]]**<br>
 Back no Oni SABI4
 
-Can be browsed at [http://a-z.jp/RF/D/DEX/BACK/SABI/BACK.html](http://a-z.jp/RF/D/DEX/BACK/SABI2/BACK.html) (replace 'SABI' with 'SABI2' or 'SABI4' respectively).
+Can be browsed at [http://a-z.jp/RF/D/DEX/BACK/SABI/BACK.html](http://a-z.jp/RF/D/DEX/BACK/SABI2/BACK.html) (replace 'SABI' with 'WABI', 'SABI2' etc.).
 
 ## [[Forrest Gump Texture Library]]
 While likely not the original source, this library features multiple textures that were used. See the **[[Forrest Gump Texture Library]]** article for more information.

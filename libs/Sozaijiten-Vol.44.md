@@ -1,4 +1,4 @@
-![Sozaijiten Vol.44 (Environmental problems)](https://static.mercdn.net/item/detail/orig/photos/m34381086069_1.jpg)<br>
+<img src="https://static.mercdn.net/item/detail/orig/photos/m34381086069_1.jpg" alt="Sozaijiten Vol.44 (Environmental problems)" width=500><br>
 **素材辞典 Vol.44 〈環境問題編〉** (Sozaijiten Vol. 44 (Environmental problems)) is a stock photo library published by Datacraft under the [[Sozaijiten|List of identified texture sources#素材辞典 (Sozaijiten)]] series. An image in this library is used in _Sonic Adventure_.
 ## Identified textures
 ### AU011

@@ -1,5 +1,5 @@
 ![cas_m_kabe03](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/cas_m_kabe03.png)<br>
-**cas_m_kabe03** is a white brick wall texture featured in Casinopolis. It appears in the PVM archive [[CASINO01]].
+**cas_m_kabe03** is a beige brick wall texture featured in Casinopolis. It appears in the PVM archive [[CASINO01]].
 ## Sources
 ### SH028 (suspected)
 ![SH028](http://i.sozaijiten.com/preview/990/99008028_PW.jpg)<br>

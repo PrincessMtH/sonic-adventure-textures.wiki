@@ -3,9 +3,13 @@
 ## Identified textures
 | NOTE: These matches do not currently have their own pages. |
 | --- |
+### IMG0001
+![IMG0001](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/sources/cinemasupply/tetsujin5/SATX_IMG0001.jpg)<br>
+[![ama_lw057](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/ama_lw057.png)](ama_lw057 "ama_lw057")
 ### IMG0009
 ![IMG0009](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/sources/cinemasupply/tetsujin5/SATX_IMG0009.jpg)<br>
-[![mr_064f_kiwaku](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/mr_064f_kiwaku.png)](mr_064f_kiwaku "mr_064f_kiwaku")
+| [![mr_064f_kiwaku](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/mr_064f_kiwaku.png)](mr_064f_kiwaku "mr_064f_kiwaku") | [![cpita05](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/cpita05.png)](cpita05 "cpita05") | [![cpita06](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/cpita06.png)](cpita06 "cpita06") |
+| --- | --- | --- |
 ### IMG0012
 ![IMG0012](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/sources/cinemasupply/tetsujin5/SATX_IMG0012.jpg)<br>
 | [![blick0](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/blick0.png)](blick0 "blick0") | [![kb_hasira5](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/kb_hasira5.png)](kb_hasira5 "kb_hasira5") | [![lmy_39](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/lmy_39.png)](lmy_39 "lmy_39") | [![s_g25](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/s_g25.png)](s_g25 "s_g25") |
@@ -17,6 +21,9 @@
 | --- | --- | --- | --- |
 | [![cpiwa04](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/cpiwa04.png)](cpiwa04 "cpiwa04") | [![cpiwa05](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/cpiwa05.png)](cpiwa05 "cpiwa05") | [![cpiwa06](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/cpiwa06.png)](cpiwa06 "cpiwa06") | [![cpiwa07](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/cpiwa07.png)](cpiwa07 "cpiwa07") |
 | [![cpiwa08](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/cpiwa08.png)](cpiwa08 "cpiwa08") | [![cpiwa09](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/cpiwa09.png)](cpiwa09 "cpiwa09") | [![cpiwa10](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/cpiwa10.png)](cpiwa10 "cpiwa10") |
+### IMG0023
+![IMG0023](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/sources/cinemasupply/tetsujin5/SATX_IMG0023.jpg)<br>
+[![cr_miki](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/cr_miki.png)](cr_miki "cr_miki")
 ### IMG0037
 ![IMG0037](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/sources/cinemasupply/tetsujin5/SATX_IMG0037.jpg)<br>
 | [![cas_sikiisi](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/cas_sikiisi.png)](cas_sikiisi "cas_sikiisi") | [![cas_iwa64](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/cas_iwa64.png)](cas_iwa64 "cas_iwa64") | [![hasira](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/hasira.png)](hasira "hasira") |
@@ -24,6 +31,9 @@
 ### IMG0041
 ![IMG0041](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/sources/cinemasupply/tetsujin5/SATX_IMG0041.jpg)<br>
 [![cas_iwa04](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/cas_iwa04.png)](cas_iwa04 "cas_iwa04")
+### IMG0068
+![IMG0068](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/sources/cinemasupply/tetsujin5/SATX_IMG0068.jpg)<br>
+[![ss_offjyari](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/ss_offjyari.png)](ss_offjyari "ss_offjyari")
 ### IMG0079
 ![IMG0079](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/sources/cinemasupply/tetsujin5/SATX_IMG0079.jpg)<br>
 | [![mra_256s_akaana](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/mra_256s_akaana.png)](mra_256s_akaana "mra_256s_akaana") | [![mra_256s_akaanb](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/mra_256s_akaanb.png)](mra_256s_akaanb "mra_256s_akaanb") | [![mra_256s_akaanc](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/mra_256s_akaanc.png)](mra_256s_akaanc "mra_256s_akaanc") | [![mr_128s_ueiwaa](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/mr_128s_ueiwaa.png)](mr_128s_ueiwaa "mr_128s_ueiwaa") |

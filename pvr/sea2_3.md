@@ -7,5 +7,5 @@
 ![s_w6](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/s_w6.png)<br>
 ## Sources
 ### TA025L
-![TA025L](http://books.maxiol.com/pictures/clipart/di_faw/150/maxiol_di_faw_025.gif)<br>
+![TA025L](https://media.discordapp.net/attachments/186426836744404992/801559549143154728/TA025L.JPG?width=300&height=300)<br>
 From **[[異彩辞典 VOL.1 〔くだもの・野菜編〕|Isaijiten Vol.1]]**.

@@ -1,5 +1,5 @@
 ![Back no Tetsujin Vol. 5: Walls of the world, trees, tiles, rock, soil and sky ACT 2](https://images-na.ssl-images-amazon.com/images/I/619Bw2twPhL._AC_.jpg)<br>
-**バックの鉄人Vol.5 世界の壁・樹木・タイル・岩・土・空・各種素材100 ACT2** (Back no Tetsujin Vol. 5: Walls of the world, trees, tiles, rock, soil and sky ACT 2) is a texture library published by CINEMA SUPPLY under the [[Back no Tetsujin|List of identified texture sources#バックの鉄人 (Back no Tetsujin)]] series. A large amount of textures in this library are used throughout _Sonic Adventure_.
+**バックの鉄人Vol.5 世界の壁・樹木・タイル・岩・土・空・各種素材100 ACT2** (Back no Tetsujin Vol. 5: Walls of the world, trees, tiles, rock, soil and sky ACT 2) is a texture library published by CINEMA SUPPLY under the [[Back no Tetsujin|List of identified texture sources#バックの鉄人 (Back no Tetsujin)]] series. A large amount of textures in this library is used throughout _Sonic Adventure_.
 ## Identified textures
 | NOTE: These matches do not currently have their own pages. |
 | --- |

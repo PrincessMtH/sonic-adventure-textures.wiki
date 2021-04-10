@@ -1,7 +1,8 @@
 ![Sozaijiten Vol.1 (Textures & Stones)](https://www.suruga-ya.jp/database/pics_light/game/145044026.jpg)<br>
 **素材辞典 Vol.1 〈テクスチャー・石編〉** (Sozaijiten Vol. 1 (Textures & Stones)) is a texture library published by Datacraft under the [[Sozaijiten|List of identified texture sources#素材辞典 (Sozaijiten)]] series. A large amount of textures in this library is used throughout _Sonic Adventure_.
 ## Identified textures
-
+| NOTE: Not every match here currently has its own page. |
+| --- |
 ### SA016
 ![SA016](http://i.sozaijiten.com/preview/990/99001016_PW.jpg)<br>
 [![cas_dairi03](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/cas_dairi03.png)](cas_dairi03 "cas_dairi03")

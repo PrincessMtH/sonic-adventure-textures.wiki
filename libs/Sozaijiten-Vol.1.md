@@ -7,7 +7,7 @@
 [![cas_dairi03](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/cas_dairi03.png)](cas_dairi03 "cas_dairi03")
 ### SA068
 ![SA068](http://i.sozaijiten.com/preview/990/99001068_PW.jpg)<br>
-| [![csn_t_64_kb1](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/csn_t_64_kb1.png)](csn_t_64_kb1 "csn_t_64_kb1") | [![csn_t_64buk](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/csn_t_64buk.png)](csn_t_64buk "csn_t_64buk") | [![csn_t_64yk2](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/csn_t_64yk2.png)](csn_t_64yk2 "csn_t_64yk2") | [![csn_t_128yk](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/csn_t_128yk.png)](csn_t_128yk "csn_t_128yk") |
+| [![csn_t_64_kb1](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/csn_t_64_kb1.png)](csn_t_128yk#csn_t_64_kb1 "csn_t_64_kb1") | [![csn_t_64buk](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/csn_t_64buk.png)](csn_t_128yk#csn_t_64buk "csn_t_64buk") | [![csn_t_64yk2](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/csn_t_64yk2.png)](csn_t_128yk#csn_t_64yk2 "csn_t_64yk2") | [![csn_t_128yk](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/csn_t_128yk.png)](csn_t_128yk "csn_t_128yk") |
 | --- | --- | --- | --- |
 ### SA072
 ![SA072](http://i.sozaijiten.com/preview/990/99001072_PW.jpg)<br>

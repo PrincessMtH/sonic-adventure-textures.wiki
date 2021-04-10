@@ -1,6 +1,6 @@
 The **Forrest Gump Texture Library** ([textures.forrest.cz](http://textures.forrest.cz/index.php)) is an online resource of free-to-use material textures maintained by [Michal Franc](http://www.michalfranc.com/). Several textures featured in this collection were used in _Sonic Adventure_.
 
-Though it's possible textures were sourced from here, this library is not the original source of most textures it hosts. As explained on [an info page](http://web.archive.org/web/20080603135956/http://textures.forrest.cz/info.html) first added around 2001, then removed after 2008, these textures were collected from online servers that offered them on a royalty free basis. The library also shares several assets with ones included in **Softimage 3D**.
+Though it's possible textures were sourced from here, this library is not the original source of most textures it hosts. As explained on [an info page](http://web.archive.org/web/20080603135956/http://textures.forrest.cz/info.html) first added around 2001, then removed after 2008, these textures were collected from online servers that offered them on a royalty free basis. The library also shares several assets with ones included in **Softimage 3D** and early versions of **Autodesk 3D Studio**.
 ## Identified textures
 ### Grassy_t
 [![Grassy_t](http://textures.forrest.cz/textures/library/organic/Grassy_t.jpg)](http://textures.forrest.cz/index.php?spgmGal=organic&spgmPic=28)<br>

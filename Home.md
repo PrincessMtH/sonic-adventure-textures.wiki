@@ -12,4 +12,7 @@ Matches are first added to the pages detailing sources, and then to individual p
 * **[[List of identified texture sources]]**
 
 ### ![How to contribute](http://file.mth.moe/htc.png)
-(coming soon, for now you can just [@MtH13208 on Twitter](https://twitter.com/MtH13208) with any findings you want to share)
+If you have any findings for _Sonic Adventure_ or _Sonic Adventure DX: Director's Cut_, please contact me on Twitter ([@MtH13208](http://twitter.com/MtH13208)) or through e-mail ([mth@mth.moe](mailto:mth@mth.moe)).<br>
+Additionally, please refer to the following pages to help with ongoing searches for already confirmed matches:
+* [[Forrest Gump Texture Library]]
+* [[Matches without sources]]

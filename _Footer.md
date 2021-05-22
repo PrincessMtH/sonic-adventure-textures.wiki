@@ -1,5 +1,5 @@
 *See also:*<br>
-[[Render96 Wiki|https://github.com/Render96/Render96Wiki/wiki]] | [[Sign up for SADX promo render project|https://twitter.com/Render96/status/1396082382457933825]] | [[VGTP public Discord|https://discord.gg/MV5QGukbTy]]
+[[Render96 Wiki|https://github.com/Render96/Render96Wiki/wiki]] | [[Render96 on the Internet Archive|https://archive.org/details/@render96]] | [[Sign up for SADX promo render project|https://twitter.com/Render96/status/1396082382457933825]] | [[VGTP Discord|https://discord.gg/MV5QGukbTy]]
 
 ***
 

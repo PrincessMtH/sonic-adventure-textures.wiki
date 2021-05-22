@@ -68,6 +68,13 @@ Volumes confirmed to have been used are:
 
 Previews of all volumes can be seen [[here|https://github.com/PrincessMtH/sonic-adventure-textures/tree/main/sources/imagemore-hfs]], sourced from a redistribution by Imagemore.
 
+## Image Gap
+### Q Vision Material Series
+Volumes "confirmed" to have been used are:
+* **[[QS-MS08 Tropical]]**
+
+Not much is known about this series yet. Image Gap's website still uses the Q for branding, which lends credence to this volume existing, but the only currently known information on the series comes from torrents featuring the images. These torrents include three series, the *Q Vision Material Series*, the *Q Vision National Series* and the *Volume Series*. The Volume Series is the only one remaining on the Image Gap website, and does not seem to contain any images with confirmed matches. 
+Previews of this volume can be seen [[here|https://github.com/PrincessMtH/sonic-adventure-textures/tree/main/sources/image-gap/QS-MS08_Tropical]].
 ## IMAGE LAND
 ### 新シリーズ (New Series)
 Volumes confirmed to have been used are:

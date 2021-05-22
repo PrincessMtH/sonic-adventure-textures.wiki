@@ -179,7 +179,7 @@ The following is a list of every standalone PVR image in the (European) Dreamcas
 | SONIC_EMBLM03 |
 | SONIC_EMBLM04 |
 | SONIC_EMBLM05 |
-| SORA60 |
+| [[SORA60|sora60]] |
 | SS_FINESKY |
 | SS_NIGHTSKY |
 | SS_NIGHTSKYB |

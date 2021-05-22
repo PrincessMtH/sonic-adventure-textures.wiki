@@ -5,7 +5,7 @@ Welcome to the **sonic-adventure-textures** wiki! This wiki is still under activ
 * [[Back no Tetsujin Vol.5]]
 * [[Forrest Gump Texture Library]]
 * [[AVA_BACK]]
-* [[grass0_t]]
+* [[z_yukis22]]
 * [[sea2_3]]
 
 Matches are first added to the pages detailing sources, and then to individual pages for in-game textures. For the most up-to-date findings, please refer to the following pages:

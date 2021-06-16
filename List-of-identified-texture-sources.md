@@ -91,7 +91,9 @@ All volumes can be browsed at [an archived version of the official website](http
 ## SourceNext
 ### MIXA IMAGE LIBRARY
 Volumes confirmed to have been used are:
+* **[[MIXA IMAGE LIBRARY Vol.12　自然美術館|MIXA Image Library Vol.12]]**<br>
+MIXA IMAGE LIBRARY Vol.12: Impressive Natural Beauty In The Nature
 * **[[MIXA IMAGE LIBRARY Vol.15　雲･空天才|MIXA Image Library Vol.15]]**<br>
 MIXA IMAGE LIBRARY Vol.15: Poetic Impression on the Sky and Clouds
 
-All volumes can be browsed at [designpocket.jp](https://designpocket.jp/sozaicd/category.aspx?m=list&c=1&s=1&brid=3).
+Volume 15 can be browsed at [designpocket.jp](https://designpocket.jp/sozaicd/category.aspx?m=list&c=1&s=1&brid=3).

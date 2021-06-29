@@ -55,10 +55,13 @@ Back no Oni SABI4
 Can be browsed at [http://a-z.jp/RF/D/DEX/BACK/SABI/BACK.html](http://a-z.jp/RF/D/DEX/BACK/SABI2/BACK.html) (replace 'SABI' with 'WABI', 'SABI2' etc.).
 
 ## Form and Function
-### [[Wraptures Extreme 3D]]
-This disc contains some texture matches, but is still actively being researched.
+### Wraptures
+Volumes potentially used are:
+* **Wraptures One**
+* **Wraptures Two**
+* [[Wraptures Extreme 3D]]
 
-It can be downloaded [here](https://archive.org/details/wrapture-e-3-d) from the Internet Archive.
+"Wraptures Extreme 3D" is a compilation disc of 70 textures from Wraptures One and Wraptures Two, marketed specifically for use with Macromedia Extreme 3D. Because it is as of yet unknown which of the volumes any matched textures are actually part of, they've been temporarily grouped under this disc, which can be downloaded [here](https://archive.org/details/wrapture-e-3-d) from the Internet Archive. The [website](http://www.formandfunction.com/) of Form and Function founder Jonathan Gibson mentions textures from this series have been used in early console games, specifically naming Virtua Fighter, which implies SEGA had access to these discs at the time Sonic Adventure was being developed.
 
 ## [[Forrest Gump Texture Library]]
 While likely not the original source, this library features multiple textures that were used. See the **[[Forrest Gump Texture Library]]** article for more information.

@@ -63,6 +63,12 @@ Volumes potentially used are:
 
 "Wraptures Extreme 3D" is a compilation disc of 70 textures from Wraptures One and Wraptures Two, marketed specifically for use with Macromedia Extreme 3D. Because it is as of yet unknown which of the volumes any matched textures are actually part of, they've been temporarily grouped under this disc, which can be downloaded [here](https://archive.org/details/wrapture-e-3-d) from the Internet Archive. The [website](http://www.formandfunction.com/) of Form and Function founder Jonathan Gibson mentions textures from this series have been used in early console games, specifically naming Virtua Fighter, which implies SEGA had access to these discs at the time Sonic Adventure was being developed.
 
+Samples for Wraptures and their other series Page Overtures are included on the Extreme 3D CD. Screenshots of these are available here:
+* [Wraptures One](https://cdn.discordapp.com/attachments/800611584414187521/859382321476141067/unknown.png) samples
+* [Wraptures Two](https://cdn.discordapp.com/attachments/800611584414187521/859383129705545728/unknown.png) samples
+* [Page Overtures One](https://cdn.discordapp.com/attachments/800611584414187521/859384673963737138/unknown.png) samples
+* [Page Overtures Two](https://cdn.discordapp.com/attachments/800611584414187521/859385107479527434/unknown.png) samples
+
 ## [[Forrest Gump Texture Library]]
 While likely not the original source, this library features multiple textures that were used. See the **[[Forrest Gump Texture Library]]** article for more information.
 

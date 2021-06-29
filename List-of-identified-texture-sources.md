@@ -56,7 +56,9 @@ Can be browsed at [http://a-z.jp/RF/D/DEX/BACK/SABI/BACK.html](http://a-z.jp/RF/
 
 ## Form and Function
 ### [[Wraptures Extreme 3D]]
-This disc contains some textures matches, but is still actively being researched.
+This disc contains some texture matches, but is still actively being researched.
+
+It can be downloaded [here](https://archive.org/details/wrapture-e-3-d) from the Internet Archive.
 
 ## [[Forrest Gump Texture Library]]
 While likely not the original source, this library features multiple textures that were used. See the **[[Forrest Gump Texture Library]]** article for more information.

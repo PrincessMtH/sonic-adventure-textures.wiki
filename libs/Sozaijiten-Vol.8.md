@@ -37,3 +37,7 @@ Suspected but unconfirmed:
 ![SH119](http://i.sozaijiten.com/preview/990/99008119_PW.jpg)<br>
 | [![am_sea10_128](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/am_sea10_128.png)](am_sea10_128 "am_sea10_128") | [![am_sea12_128](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/am_sea12_128.png)](am_sea12_128 "am_sea12_128") |
 | :---: | :---: |
+### SH166
+![SH166](http://i.sozaijiten.com/preview/990/99008166_PW.jpg)<br>
+| [![cas_2fkabe01](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/cas_2fkabe01.png)](cas_2fkabe01 "cas_2fkabe01") | [![tp1_13](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/tp1_13.png)](tp1_13 "tp1_13") |
+| :---: | :---: |

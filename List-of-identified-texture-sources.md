@@ -56,12 +56,10 @@ Can be browsed at [http://a-z.jp/RF/D/DEX/BACK/SABI/BACK.html](http://a-z.jp/RF/
 
 ## Form and Function
 ### Wraptures
-Volumes potentially used are:
-* **Wraptures One**
-* **Wraptures Two**
-* [[Wraptures Extreme 3D]]
+Volumes confirmed to have been used are:
+* **[[Wraptures One]]**
 
-"Wraptures Extreme 3D" is a compilation disc of 70 textures from Wraptures One and Wraptures Two, marketed specifically for use with Macromedia Extreme 3D. Because it is as of yet unknown which of the volumes any matched textures are actually part of, they've been temporarily grouped under this disc, which can be downloaded [here](https://archive.org/details/wrapture-e-3-d) from the Internet Archive. The [website](http://www.formandfunction.com/) of Form and Function founder Jonathan Gibson mentions textures from this series have been used in early console games, specifically naming Virtua Fighter, which implies SEGA had access to these discs at the time Sonic Adventure was being developed.
+Additionally, "Wraptures Extreme 3D" is a compilation disc of 70 textures from Wraptures One and Wraptures Two, marketed specifically for use with Macromedia Extreme 3D. It can be downloaded [here](https://archive.org/details/wrapture-e-3-d) from the Internet Archive. The [website](http://www.formandfunction.com/) of Form and Function founder Jonathan Gibson mentions textures from this series have been used in early console games, specifically naming Virtua Fighter, which implies SEGA had access to these discs at the time Sonic Adventure was being developed.
 
 Samples for Wraptures and their other series Page Overtures are included on the Extreme 3D CD. Screenshots of these are available here:
 * [Wraptures One](https://cdn.discordapp.com/attachments/800611584414187521/859382321476141067/unknown.png) samples

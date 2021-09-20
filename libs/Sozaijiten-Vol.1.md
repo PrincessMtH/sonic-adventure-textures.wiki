@@ -34,6 +34,8 @@
 ![SA196](http://i.sozaijiten.com/preview/990/99001196_PW.jpg)<br>
 | [![ken64_st01](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/ken64_st01.png)](ken64_st01 "ken64_st01") | [![ken64_st02](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/ken64_st02.png)](ken64_st02 "ken64_st02") | [![ken64_st03](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/ken64_st03.png)](ken64_st03 "ken64_st03") | [![ken64_st05](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/ken64_st05.png)](ken64_st05 "ken64_st05") |
 | --- | --- | --- | --- |
+| [![mr_128k_cphori](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/mr_128k_cphori.png)](mr_128k_cphori "mr_128k_cphori") |
 ### SA197
 ![SA197](http://i.sozaijiten.com/preview/990/99001197_PW.jpg)<br>
-[![mr_128k_chyuka](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/mr_128k_chyuka.png)](mr_128k_chyuka "mr_128k_chyuka")
+| [![mr_064o_kiso03](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/mr_064o_kiso03.png)](mr_064o_kiso03 "mr_064o_kiso03") | [![mr_128k_chyuka](https://github.com/PrincessMtH/sonic-adventure-textures/blob/main/dceu/mr_128k_chyuka.png)](mr_128k_chyuka "mr_128k_chyuka") |
+| --- | --- |

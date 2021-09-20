@@ -8,6 +8,8 @@ The following is a list of sources that were confirmed to be used in _Sonic Adve
 While there does not appear to be any official way to purchase new copies of CDs or digital downloads of volumes in this series, CDs are often up for auction on [Amazon](https://www.amazon.co.jp/CINEMA-SUPPLY/b/ref=bl_dp_s_web_2828565051?ie=UTF8&node=2828565051&field-lbr_brands_browse-bin=CINEMA+SUPPLY) and [Yahoo! Japan Auctions](https://auctions.yahoo.co.jp/seller/sozai_cd?sid=sozai_cd&b=1&n=50&p=%E3%83%90%E3%83%83%E3%82%AF%E3%81%AE%E9%89%84%E4%BA%BA&auccat=&aq=-1&oq=&anchor=1&slider=).
 
 Volumes confirmed to have been used are:
+* **[[バックの鉄人Vol.4 世界の壁・樹木・タイル・岩・土・空・各種素材100 ACT1|Back no Tetsujin Vol.4]]**<br>
+(Vol. 4: Walls of the world, trees, tiles, rock, soil and sky ACT 1)
 * **[[バックの鉄人Vol.5 世界の壁・樹木・タイル・岩・土・空・各種素材100 ACT2|Back no Tetsujin Vol.5]]**<br>
 (Vol. 5: Walls of the world, trees, tiles, rock, soil and sky ACT 2)
 * **[[バックの鉄人Vol.6 世界の壁・樹木・タイル・岩・土・空・各種素材100 ACT3|Back no Tetsujin Vol.6]]**<br>
